@@ -1,0 +1,864 @@
+[
+ {
+  "objectID": 544227,
+  "isHighlight": true,
+  "accessionNumber": "17.9.1",
+  "accessionYear": "1917",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/eg/original/DP248993.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/eg/web-large/DP248993.jpg",
+  "additionalImages": [
+   "https://images.metmuseum.org/CRDImages/eg/original/DP247657.jpg",
+   "https://images.metmuseum.org/CRDImages/eg/original/DP248994.jpg",
+   "https://images.metmuseum.org/CRDImages/eg/original/DP248992.jpg",
+   "https://images.metmuseum.org/CRDImages/eg/original/DP345114.jpg",
+   "https://images.metmuseum.org/CRDImages/eg/original/eg17.9.1.AV1.jpg"
+  ],
+  "constituents": null,
+  "department": "Egyptian Art",
+  "objectName": "Figurine, Hippopotamus (\"William\")",
+  "title": "Hippopotamus (\"William\")",
+  "culture": "",
+  "period": "Middle Kingdom",
+  "dynasty": "Dynasty 12",
+  "reign": "Senwosret I to Senwosret II",
+  "portfolio": "",
+  "artistRole": "",
+  "artistPrefix": "",
+  "artistDisplayName": "",
+  "artistDisplayBio": "",
+  "artistSuffix": "",
+  "artistAlphaSort": "",
+  "artistNationality": "",
+  "artistBeginDate": "",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "ca. 1961–1878 B.C.",
+  "objectBeginDate": -1961,
+  "objectEndDate": -1878,
+  "medium": "Faience",
+  "dimensions": "L. 20 cm (7 7/8 in.); W. 7.5 cm (2 15/16 in.); H. 11.2 cm (4 7/16 in.)",
+  "measurements": [
+   {
+    "elementName": "Overall",
+    "elementDescription": null,
+    "elementMeasurements": {
+     "Height": 11.2,
+     "Length": 20,
+     "Width": 7.5
+    }
+   }
+  ],
+  "creditLine": "Gift of Edward S. Harkness, 1917",
+  "geographyType": "From",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "Egypt",
+  "region": "Middle Egypt",
+  "subregion": "Meir",
+  "locale": "Tomb B3  of the nomarch Senbi II",
+  "locus": "pit 1 (steward Senbi)",
+  "excavation": "Khashaba excavations, 1910",
+  "river": "",
+  "classification": "",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2026-10-14T04:50:13.043Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/544227",
+  "tags": [
+   {
+    "term": "Hippos",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300258403",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q34505"
+   }
+  ],
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q137836",
+  "isTimelineWork": true,
+  "GalleryNumber": "111"
+ },
+ {
+  "objectID": 544082,
+  "isHighlight": false,
+  "accessionNumber": "26.7.901",
+  "accessionYear": "1926",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/eg/original/26.7.901_left_3_4.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/eg/web-large/26.7.901_left_3_4.jpg",
+  "additionalImages": [
+   "https://images.metmuseum.org/CRDImages/eg/original/26.7.901_front.jpg",
+   "https://images.metmuseum.org/CRDImages/eg/original/26.7.901_rp.jpg",
+   "https://images.metmuseum.org/CRDImages/eg/original/26.7.901_back.jpg",
+   "https://images.metmuseum.org/CRDImages/eg/original/26.7.901_lp.jpg",
+   "https://images.metmuseum.org/CRDImages/eg/original/DP345458.jpg",
+   "https://images.metmuseum.org/CRDImages/eg/original/DT226058.jpg",
+   "https://images.metmuseum.org/CRDImages/eg/original/DP206142.jpg"
+  ],
+  "constituents": null,
+  "department": "Egyptian Art",
+  "objectName": "Figurine, Jerboa",
+  "title": "Jerboa figurine",
+  "culture": "",
+  "period": "Middle Kingdom",
+  "dynasty": "Dynasty 12–13",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "",
+  "artistPrefix": "",
+  "artistDisplayName": "",
+  "artistDisplayBio": "",
+  "artistSuffix": "",
+  "artistAlphaSort": "",
+  "artistNationality": "",
+  "artistBeginDate": "",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "ca. 1850–1640 B.C.",
+  "objectBeginDate": -1850,
+  "objectEndDate": -1640,
+  "medium": "Faience",
+  "dimensions": "L. 4.3 cm (1 11/16 in.); W. 3 cm (1 3/16 in.); H. 4.2 cm (1 5/8 in.)",
+  "measurements": [
+   {
+    "elementName": "Overall",
+    "elementDescription": null,
+    "elementMeasurements": {
+     "Height": 4.2,
+     "Length": 4.3,
+     "Width": 3
+    }
+   }
+  ],
+  "creditLine": "Purchase, Edward S. Harkness Gift, 1926",
+  "geographyType": "Possibly from",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "",
+  "region": "Memphite Region",
+  "subregion": "Heliopolis (Iunu; On)",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2025-11-21T10:05:27.96Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/544082",
+  "tags": [
+   {
+    "term": "Animals",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300249525",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q729"
+   }
+  ],
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116251856",
+  "isTimelineWork": false,
+  "GalleryNumber": "111"
+ },
+ {
+  "objectID": 545213,
+  "isHighlight": true,
+  "accessionNumber": "26.7.874",
+  "accessionYear": "1926",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/eg/original/DP-28668-005.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/eg/web-large/DP-28668-005.jpg",
+  "additionalImages": [
+   "https://images.metmuseum.org/CRDImages/eg/original/DP-28668-001.jpg",
+   "https://images.metmuseum.org/CRDImages/eg/original/DP-28668-002.jpg",
+   "https://images.metmuseum.org/CRDImages/eg/original/DP-28668-003.jpg",
+   "https://images.metmuseum.org/CRDImages/eg/original/DP-28668-004.jpg",
+   "https://images.metmuseum.org/CRDImages/eg/original/DT8831.jpg"
+  ],
+  "constituents": null,
+  "department": "Egyptian Art",
+  "objectName": "Amulet, baboon",
+  "title": "Figure of a Baboon",
+  "culture": "",
+  "period": "Late Period, Saite Period",
+  "dynasty": "Dynasty 26",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "",
+  "artistPrefix": "",
+  "artistDisplayName": "",
+  "artistDisplayBio": "",
+  "artistSuffix": "",
+  "artistAlphaSort": "",
+  "artistNationality": "",
+  "artistBeginDate": "",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "664–525 BCE",
+  "objectBeginDate": -664,
+  "objectEndDate": -525,
+  "medium": "Faience",
+  "dimensions": "H. 9.8 × W. 4.3 × D. 5.7 cm (3 7/8 × 1 11/16 × 2 1/4 in.)",
+  "measurements": [
+   {
+    "elementName": "Overall",
+    "elementDescription": null,
+    "elementMeasurements": {
+     "Depth": 5.7,
+     "Height": 9.8,
+     "Width": 4.3
+    }
+   }
+  ],
+  "creditLine": "Purchase, Edward S. Harkness Gift, 1926",
+  "geographyType": "Probably from",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "",
+  "region": "Memphite Region",
+  "subregion": "Memphis (Mit Rahina)",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2026-02-04T04:58:06.107Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/545213",
+  "tags": [
+   {
+    "term": "Baboons",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300255548",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q159429"
+   }
+  ],
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q29385868",
+  "isTimelineWork": false,
+  "GalleryNumber": "127"
+ },
+ {
+  "objectID": 570752,
+  "isHighlight": false,
+  "accessionNumber": "90.6.115",
+  "accessionYear": "1890",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/eg/original/90.6.115_EGDP013897.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/eg/web-large/90.6.115_EGDP013897.jpg",
+  "additionalImages": [
+   "https://images.metmuseum.org/CRDImages/eg/original/90.6.115_EGDP013899.jpg",
+   "https://images.metmuseum.org/CRDImages/eg/original/90.6.115_EGDP013900.jpg",
+   "https://images.metmuseum.org/CRDImages/eg/original/90.6.115_EGDP013898.jpg"
+  ],
+  "constituents": null,
+  "department": "Egyptian Art",
+  "objectName": "Mummy, crocodile",
+  "title": "Sacred animal mummy of crocodile",
+  "culture": "",
+  "period": "Late Period–Roman Period",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "",
+  "artistPrefix": "",
+  "artistDisplayName": "",
+  "artistDisplayBio": "",
+  "artistSuffix": "",
+  "artistAlphaSort": "",
+  "artistNationality": "",
+  "artistBeginDate": "",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "380 BCE–CE 100",
+  "objectBeginDate": -405,
+  "objectEndDate": -395,
+  "medium": "Linen, animal remains",
+  "dimensions": "H. 2.3 cm (7/8 in.); W. 3.5 cm (1 3/8 in.); L. 32.4 cm (12 3/4 in.)",
+  "measurements": [
+   {
+    "elementName": "Overall",
+    "elementDescription": null,
+    "elementMeasurements": {
+     "Height": 2.3,
+     "Length": 32.4,
+     "Width": 3.5
+    }
+   }
+  ],
+  "creditLine": "Gift of James Douglas, 1890",
+  "geographyType": "Possibly from",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "",
+  "region": "Middle Egypt",
+  "subregion": "Manfalut",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2026-08-01T04:49:33.94Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/570752",
+  "tags": [
+   {
+    "term": "Crocodiles",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300250293",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q2535664"
+   },
+   {
+    "term": "Mummies",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300262951",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q43616"
+   }
+  ],
+  "objectWikidata_URL": "",
+  "isTimelineWork": false,
+  "GalleryNumber": "130"
+ },
+ {
+  "objectID": 42102,
+  "isHighlight": false,
+  "accessionNumber": "02.18.730a–l",
+  "accessionYear": "1902",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/as/original/DT5058.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/as/web-large/DT5058.jpg",
+  "additionalImages": [
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-001.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-002.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-003.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-004.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-005.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-006.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-007.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-008.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-009.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-010.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-011.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-012.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-013.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-014.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-015.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-016.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-017.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-018.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-019.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-020.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-021.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-022.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-023.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-024.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-025.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-026.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-027.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-028.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-029.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-030.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-031.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-032.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-033.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-034.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-035.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-036.jpg",
+   "https://images.metmuseum.org/CRDImages/as/original/DP-18674-037.jpg"
+  ],
+  "constituents": null,
+  "department": "Asian Art",
+  "objectName": "Zodiac symbols",
+  "title": "Twelve animals of the Chinese zodiac",
+  "culture": "China",
+  "period": "Qing dynasty (1644–1911)",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "",
+  "artistPrefix": "",
+  "artistDisplayName": "",
+  "artistDisplayBio": "",
+  "artistSuffix": "",
+  "artistAlphaSort": "",
+  "artistNationality": "",
+  "artistBeginDate": "",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "18th–19th century",
+  "objectBeginDate": 1700,
+  "objectEndDate": 1899,
+  "medium": "Jade (nephrite)",
+  "dimensions": "Overall (each approx.): H. 2 1/4 in. (5.7 cm); W. 1 3/4 in. (4.4 cm)",
+  "measurements": [
+   {
+    "elementName": "Overall",
+    "elementDescription": "d, e, f",
+    "elementMeasurements": {
+     "Depth": 3.3338,
+     "Height": 5.5563,
+     "Width": 4.445
+    }
+   },
+   {
+    "elementName": "Overall",
+    "elementDescription": "k",
+    "elementMeasurements": {
+     "Depth": 3.3338,
+     "Height": 5.9267,
+     "Width": 3.9688
+    }
+   },
+   {
+    "elementName": "Overall",
+    "elementDescription": "g",
+    "elementMeasurements": {
+     "Depth": 3.3338,
+     "Height": 5.715,
+     "Width": 4.1275
+    }
+   },
+   {
+    "elementName": "Overall",
+    "elementDescription": "each approx.",
+    "elementMeasurements": {
+     "Height": 5.7150116,
+     "Width": 4.4450088
+    }
+   },
+   {
+    "elementName": "Overall",
+    "elementDescription": "a, c,  i",
+    "elementMeasurements": {
+     "Depth": 3.3338,
+     "Height": 5.5563,
+     "Width": 3.9688
+    }
+   },
+   {
+    "elementName": "Overall",
+    "elementDescription": "b",
+    "elementMeasurements": {
+     "Depth": 3.3338,
+     "Height": 5.5563,
+     "Width": 4.1275
+    }
+   },
+   {
+    "elementName": "Overall",
+    "elementDescription": "l",
+    "elementMeasurements": {
+     "Height": 5.5563,
+     "Width": 4.1275
+    }
+   },
+   {
+    "elementName": "Overall",
+    "elementDescription": "j",
+    "elementMeasurements": {
+     "Depth": 3.0163,
+     "Height": 5.5563,
+     "Width": 3.9688
+    }
+   },
+   {
+    "elementName": "Overall",
+    "elementDescription": "h",
+    "elementMeasurements": {
+     "Depth": 3.3338,
+     "Height": 5.2388,
+     "Width": 4.1275
+    }
+   }
+  ],
+  "creditLine": "Gift of Heber R. Bishop, 1902",
+  "geographyType": "",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Jade",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2026-01-31T04:58:17.073Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/42102",
+  "tags": [
+   {
+    "term": "Animals",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300249525",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q729"
+   },
+   {
+    "term": "Dragons",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300375726",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q7559"
+   },
+   {
+    "term": "Roosters",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300380127",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q2216236"
+   },
+   {
+    "term": "Dogs",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300265714",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q144"
+   },
+   {
+    "term": "Goats",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300250122",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q2934"
+   },
+   {
+    "term": "Horses",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300250148",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q726"
+   },
+   {
+    "term": "Monkeys",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300250028",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q1367"
+   },
+   {
+    "term": "Pigs",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300250114",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q58697"
+   },
+   {
+    "term": "Rabbits",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300250218",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q9394"
+   },
+   {
+    "term": "Rats",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300250596",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q26018"
+   },
+   {
+    "term": "Snakes",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300250870",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q2102"
+   },
+   {
+    "term": "Tigers",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300249063",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q19939"
+   },
+   {
+    "term": "Zodiac",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300009937",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q40540"
+   },
+   {
+    "term": "Ox",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300250282",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q473194"
+   }
+  ],
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116726673",
+  "isTimelineWork": true,
+  "GalleryNumber": "207"
+ },
+ {
+  "objectID": 447045,
+  "isHighlight": false,
+  "accessionNumber": "18.26.2",
+  "accessionYear": "1918",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/is/original/DP231330.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/is/web-large/DP231330.jpg",
+  "additionalImages": [
+   "https://images.metmuseum.org/CRDImages/is/original/sf18-26-2r.jpg",
+   "https://images.metmuseum.org/CRDImages/is/original/38003.jpg",
+   "https://images.metmuseum.org/CRDImages/is/original/DT205958.jpg",
+   "https://images.metmuseum.org/CRDImages/is/original/DP231960.jpg"
+  ],
+  "constituents": [
+   {
+    "constituentID": 135013,
+    "role": "Author",
+    "name": "Ibn Bakhtishu&#39;",
+    "constituentULAN_URL": "",
+    "constituentWikidata_URL": "",
+    "gender": ""
+   }
+  ],
+  "department": "Islamic Art",
+  "objectName": "Folio from an illustrated manuscript",
+  "title": "\"Pair of Eagles\", Folio from a Manafi' al-hayawan (On the Usefulness of Animals) of Ibn Bakhtishu'",
+  "culture": "",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "Author",
+  "artistPrefix": "",
+  "artistDisplayName": "Ibn Bakhtishu'",
+  "artistDisplayBio": "died 1058",
+  "artistSuffix": "",
+  "artistAlphaSort": "Ibn Bakhtishu'",
+  "artistNationality": "",
+  "artistBeginDate": "0958",
+  "artistEndDate": "1058",
+  "artistGender": "",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "ca. 1300",
+  "objectBeginDate": 1275,
+  "objectEndDate": 1325,
+  "medium": "Ink, opaque watercolor, and gold on paper",
+  "dimensions": "Painting: H. 5 3/4 in. (14.6 cm)\r\n                W. 6 3/16 in. (15.7 cm)\r\nPage: H. 15 7/8 in. (40.3 cm)\r\n          W. 12 1/2 in. (31.8 cm)\r\nMat: H. 19 1/4 in. (55.9 cm)\r\n        W. 14 1/4 in. (40.6 cm)",
+  "measurements": [
+   {
+    "elementName": "Overall",
+    "elementDescription": "Painting",
+    "elementMeasurements": {
+     "Height": 14.6,
+     "Width": 15.7
+    }
+   },
+   {
+    "elementName": "Mat",
+    "elementDescription": null,
+    "elementMeasurements": {
+     "Height": 55.8801,
+     "Width": 40.6401
+    }
+   },
+   {
+    "elementName": "Other",
+    "elementDescription": "Page",
+    "elementMeasurements": {
+     "Height": 40.3226,
+     "Width": 31.7501
+    }
+   }
+  ],
+  "creditLine": "Rogers Fund, 1918",
+  "geographyType": "Attributed to",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "Iran",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Codices",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2025-09-22T10:00:14.863Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/447045",
+  "tags": [
+   {
+    "term": "Eagles",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300250049",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q2092297"
+   },
+   {
+    "term": "Flowers",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300132399",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q506"
+   }
+  ],
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116242755",
+  "isTimelineWork": false,
+  "GalleryNumber": "455"
+ },
+ {
+  "objectID": 452057,
+  "isHighlight": false,
+  "accessionNumber": "69.153",
+  "accessionYear": "1969",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/is/original/DP216063.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/is/web-large/DP216063.jpg",
+  "additionalImages": [
+   "https://images.metmuseum.org/CRDImages/is/original/DP216062.jpg",
+   "https://images.metmuseum.org/CRDImages/is/original/ISL70.jpg",
+   "https://images.metmuseum.org/CRDImages/is/original/DT5109.jpg",
+   "https://images.metmuseum.org/CRDImages/is/original/h1_69.153.jpg",
+   "https://images.metmuseum.org/CRDImages/is/original/sf69-153a.jpg",
+   "https://images.metmuseum.org/CRDImages/is/original/ISL167.jpg"
+  ],
+  "constituents": null,
+  "department": "Islamic Art",
+  "objectName": "Flask",
+  "title": "Animal Flask",
+  "culture": "",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "",
+  "artistPrefix": "",
+  "artistDisplayName": "",
+  "artistDisplayBio": "",
+  "artistSuffix": "",
+  "artistAlphaSort": "",
+  "artistNationality": "",
+  "artistBeginDate": "",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "late 7th–8th century",
+  "objectBeginDate": 675,
+  "objectEndDate": 799,
+  "medium": "Glass, amber-colored; blown, applied decoration",
+  "dimensions": "H. 4 3/8 in. (11.1 cm)\r\nGr. L. 3 1/4 in. (8.3 cm)\r\nGr. Diam. 1 7/8 in. (4.7 cm)",
+  "measurements": [
+   {
+    "elementName": "Other",
+    "elementDescription": "Maximum",
+    "elementMeasurements": {
+     "Diameter": 4.8
+    }
+   },
+   {
+    "elementName": "Other",
+    "elementDescription": "Greatest",
+    "elementMeasurements": {
+     "Length": 8.3
+    }
+   },
+   {
+    "elementName": "Other",
+    "elementDescription": null,
+    "elementMeasurements": {
+     "Height": 11.1
+    }
+   },
+   {
+    "elementName": "Overall",
+    "elementDescription": null,
+    "elementMeasurements": {
+     "Height": 11.1
+    }
+   }
+  ],
+  "creditLine": "Gift of Mrs. Charles S. Payson, 1969",
+  "geographyType": "Attributed to",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "probably Syria",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Glass",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2025-09-22T10:00:14.863Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/452057",
+  "tags": [
+   {
+    "term": "Animals",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300249525",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q729"
+   }
+  ],
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q116281891",
+  "isTimelineWork": true,
+  "GalleryNumber": "451"
+ },
+ {
+  "objectID": 316678,
+  "isHighlight": false,
+  "accessionNumber": "1991.419.18",
+  "accessionYear": "1991",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/ao/original/DP-26896-001.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ao/web-large/DP-26896-001.jpg",
+  "additionalImages": [],
+  "constituents": null,
+  "department": "The Michael C. Rockefeller Wing",
+  "objectName": "Pendant",
+  "title": "Double-End Animal Pendant",
+  "culture": "Conte (?)",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "",
+  "artistPrefix": "",
+  "artistDisplayName": "",
+  "artistDisplayBio": "",
+  "artistSuffix": "",
+  "artistAlphaSort": "",
+  "artistNationality": "",
+  "artistBeginDate": "",
+  "artistEndDate": "",
+  "artistGender": "",
+  "artistWikidata_URL": "",
+  "artistULAN_URL": "",
+  "objectDate": "5th–8th century",
+  "objectBeginDate": 400,
+  "objectEndDate": 800,
+  "medium": "Gold",
+  "dimensions": "H. 2 × W. 3 × D. 1 in. (5.1 × 7.6 × 2.5 cm)",
+  "measurements": [
+   {
+    "elementName": "Overall",
+    "elementDescription": null,
+    "elementMeasurements": {
+     "Depth": 2.540005,
+     "Height": 5.08001,
+     "Width": 7.620015
+    }
+   }
+  ],
+  "creditLine": "Jan Mitchell and Sons Collection, Gift of Jan Mitchell, 1991",
+  "geographyType": "",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "Panama",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Metal-Ornaments",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2025-12-20T04:50:39.43Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/316678",
+  "tags": [
+   {
+    "term": "Animals",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300249525",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q729"
+   }
+  ],
+  "objectWikidata_URL": "",
+  "isTimelineWork": true,
+  "GalleryNumber": "360"
+ }
+]

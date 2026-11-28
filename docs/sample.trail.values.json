@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "template": {
+    "module": "../templates/trail.tsx",
+    "id": "docent.Trail",
+    "version": "1.0.0",
+    "sha256": "e5b328e8badeb78f35178ef3ac207843737646eb4c6190432daaac83c6bb9dc9"
+  },
+  "formats": [
+    "a4"
+  ],
+  "values": {
+    "title": "Animals around the world",
+    "museum": "The Metropolitan Museum of Art",
+    "band": "Ages 8–11",
+    "group": "Year 5, Oak Class (sample)",
+    "visit": "2026-12-10",
+    "meet": "10:00 at the Great Hall information desk, Fifth Avenue entrance",
+    "note": "Groups of six, one adult each. Pencils only in the galleries.",
+    "date": "2026-11-29",
+    "offView": 0,
+    "stops": [
+      {
+        "n": 1,
+        "title": "Hippopotamus (\"William\")",
+        "who": "from the Egyptian Art department",
+        "date": "ca. 1961–1878 B.C.",
+        "medium": "Faience",
+        "gallery": "111",
+        "image": "https://images.metmuseum.org/CRDImages/eg/web-large/DP248993.jpg",
+        "q1": "Read the label: what is it made of?",
+        "answer": "Faience",
+        "q2": "What animal is it? What is it doing?",
+        "url": "https://www.metmuseum.org/art/collection/search/544227"
+      },
+      {
+        "n": 2,
+        "title": "Jerboa figurine",
+        "who": "from the Egyptian Art department",
+        "date": "ca. 1850–1640 B.C.",
+        "medium": "Faience",
+        "gallery": "111",
+        "image": "https://images.metmuseum.org/CRDImages/eg/web-large/26.7.901_left_3_4.jpg",
+        "q1": "Read the label: when was it made?",
+        "answer": "ca. 1850–1640 B.C.",
+        "q2": "Draw one small detail you might miss if you walked past.",
+        "url": "https://www.metmuseum.org/art/collection/search/544082"
+      },
+      {
+        "n": 3,
+        "title": "Figure of a Baboon",
+        "who": "from the Egyptian Art department",
+        "date": "664–525 BCE",
+        "medium": "Faience",
+        "gallery": "127",
+        "image": "https://images.metmuseum.org/CRDImages/eg/web-large/DP-28668-005.jpg",
+        "q1": "Read the label: who made it, or where is it from?",
+        "answer": "from the Egyptian Art department",
+        "q2": "If it could make a sound, what would it be?",
+        "url": "https://www.metmuseum.org/art/collection/search/545213"
+      },
+      {
+        "n": 4,
+        "title": "Sacred animal mummy of crocodile",
+        "who": "from the Egyptian Art department",
+        "date": "380 BCE–CE 100",
+        "medium": "Linen, animal remains",
+        "gallery": "130",
+        "image": "https://images.metmuseum.org/CRDImages/eg/web-large/90.6.115_EGDP013897.jpg",
+        "q1": "Read the label: what is it made of?",
+        "answer": "Linen, animal remains",
+        "q2": "Which word fits it best: scary, funny, beautiful or strange? Why?",
+        "url": "https://www.metmuseum.org/art/collection/search/570752"
+      },
+      {
+        "n": 5,
+        "title": "Twelve animals of the Chinese zodiac",
+        "who": "China",
+        "date": "18th–19th century",
+        "medium": "Jade (nephrite)",
+        "gallery": "207",
+        "image": "https://images.metmuseum.org/CRDImages/as/web-large/DT5058.jpg",
+        "q1": "Read the label: when was it made?",
+        "answer": "18th–19th century",
+        "q2": "What animal is it? What is it doing?",
+        "url": "https://www.metmuseum.org/art/collection/search/42102"
+      },
+      {
+        "n": 6,
+        "title": "Double-End Animal Pendant",
+        "who": "Conte (?)",
+        "date": "5th–8th century",
+        "medium": "Gold",
+        "gallery": "360",
+        "image": "https://images.metmuseum.org/CRDImages/ao/web-large/DP-26896-001.jpg",
+        "q1": "Read the label: who made it, or where is it from?",
+        "answer": "Conte (?)",
+        "q2": "Draw one small detail you might miss if you walked past.",
+        "url": "https://www.metmuseum.org/art/collection/search/316678"
+      },
+      {
+        "n": 7,
+        "title": "Animal Flask",
+        "who": "from the Islamic Art department",
+        "date": "late 7th–8th century",
+        "medium": "Glass, amber-colored; blown, applied decoration",
+        "gallery": "451",
+        "image": "https://images.metmuseum.org/CRDImages/is/web-large/DP216063.jpg",
+        "q1": "Read the label: what is it made of?",
+        "answer": "Glass, amber-colored; blown, applied decoration",
+        "q2": "If it could make a sound, what would it be?",
+        "url": "https://www.metmuseum.org/art/collection/search/452057"
+      },
+      {
+        "n": 8,
+        "title": "\"Pair of Eagles\", Folio from a Manafi' al-hayawan (On the Usefulness of Animals) of Ibn Bakhtishu'",
+        "who": "Ibn Bakhtishu'",
+        "date": "ca. 1300",
+        "medium": "Ink, opaque watercolor, and gold on paper",
+        "gallery": "455",
+        "image": "https://images.metmuseum.org/CRDImages/is/web-large/DP231330.jpg",
+        "q1": "Read the label: when was it made?",
+        "answer": "ca. 1300",
+        "q2": "Which word fits it best: scary, funny, beautiful or strange? Why?",
+        "url": "https://www.metmuseum.org/art/collection/search/447045"
+      }
+    ]
+  }
+}

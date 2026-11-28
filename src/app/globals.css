@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+/* Docent: a field trip. White, deep blue ink, warm sticker colours for stops. */
+:root {
+  --paper: #ffffff;
+  --wash: #f3f6fa;
+  --ink: #14213d;
+  --ink-2: #36435e;
+  --muted: #5c6780;
+  --line: #e0e5ee;
+  --rule: #cbd3df;
+  --blue: #1d4e89;
+  --sky: #e3edf8;
+  --sun: #f4b942;
+  --teal: #4fb0a6;
+  --coral: #e58f65;
+  --red: #b42318;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-wash: var(--wash);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-rule: var(--rule);
+  --color-blue: var(--blue);
+  --color-sky: var(--sky);
+  --color-sun: var(--sun);
+  --color-teal: var(--teal);
+  --color-coral: var(--coral);
+  --color-red: var(--red);
+  --font-sans: var(--font-nunito), "Helvetica Neue", Arial, sans-serif;
+  --font-serif: var(--font-lora), Georgia, serif;
+}
+
+html { -webkit-font-smoothing: antialiased; }
+body { background: var(--paper); color: var(--ink); font-family: var(--font-nunito), "Helvetica Neue", Arial, sans-serif; }
+::selection { background: var(--sky); }
+
+@layer components {
+  .label { font-weight: 800; font-size: 11.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  .btn { display: inline-flex; align-items: center; gap: 8px; border-radius: 10px; font-weight: 800; font-size: 15px; padding: 8px 15px; white-space: nowrap; transition: background-color 120ms ease, border-color 120ms ease; }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-ink { background: var(--blue); color: #fff; }
+  .btn-ink:hover:not(:disabled) { background: #173f6f; }
+  .btn-line { background: var(--paper); color: var(--ink); border: 1.5px solid var(--rule); }
+  .btn-line:hover:not(:disabled) { border-color: var(--ink); }
+  .input { width: 100%; background: var(--paper); border: 1.5px solid var(--rule); border-radius: 10px; padding: 8px 12px; font-size: 15px; outline: none; transition: border-color 120ms ease; }
+  .input:focus { border-color: var(--blue); }
+}
